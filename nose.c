@@ -1,6 +1,6 @@
-#include <studio.h>
+#include <stdio.h>
 
 void main ()
 {
-  prinft("Hola mundo");
+  printf("Hola mundo");
 }
